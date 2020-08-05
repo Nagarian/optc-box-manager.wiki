@@ -2,6 +2,8 @@
 
 With this tool, you can more easily clean your box after a pull on a Sugo Fest. In addition, you will be prepared for the next Skill-up event incoming.
 
+[![OPTC Box Manager - How To use Sugo Cleaner ?](https://img.youtube.com/vi/qvkJ-F54Re4/maxresdefault.jpg)](https://youtu.be/qvkJ-F54Re4)
+
 ## How it works
 
 This tool will help you sort your box by creating temporary list. Indeed, on this screen you will not add units on your box directly, instead you will be suggested on how to spend it efficiently.
