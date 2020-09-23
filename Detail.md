@@ -41,7 +41,9 @@ This section is composed of collapsible panels, one for every statistic availabl
 
 - Special Level
 - Cotton Candies
-  - +200 is currently in beta
+  - ATK
+  - HP
+  - RCV
 - Limit Break level
   - when the unit has **Captain Ability** amelioration, you are also informed about its current and max state
   - when the unit has locked **Sailor Ability**, they will appear as greyed until you gain them following the LB level
@@ -49,6 +51,9 @@ This section is composed of collapsible panels, one for every statistic availabl
   - when you key unlocked the unit, the color of the limit break is updated to red like in the game
 - Potentials Abilities level
 - Support level
+- Pirate Festival
+  - Special Level
+  - Ability Level
 - Evolution (see below for more details)
 
 > Concerning the tracking of Pirate Fest Ability level and Special an issue is open and should be completed when we will understand how they worked! So probably when they will be available on global. You can subscribe to [this issue](https://github.com/Nagarian/optc-box-manager/issues/49) to be warned when they will be released.

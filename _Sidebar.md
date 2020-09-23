@@ -14,12 +14,14 @@
    4. [Search Collections](Search-Collections) -->
 
 6. [Sugo Cleaner](SugoCleaner)
+7. [Gather Island](GatherIsland)
 
-<!-- 7. [Settings](Settings)
+<!-- 8. [Settings](Settings)
    1. [Export/Import/Reset](Export-Import-Reset)
    2. [Update and changelog](Update-and-changelog)
    3. [Beta Feature](Beta-Feature)
-8. [FAQ](FAQ) -->
+9. [FAQ](FAQ) -->
 
 ## Featured video
+
 [![OPTC Box Manager - How To ... ?](https://img.youtube.com/vi/N9NX-BYk5bI/maxresdefault.jpg)](https://youtu.be/N9NX-BYk5bI)
