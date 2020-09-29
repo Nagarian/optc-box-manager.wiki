@@ -21,6 +21,7 @@ Located at the top of the page, you can find basic information about your unit l
 - his game ID
   - there is a known issue where global exclusive units (i.e.: Kung-fu Luffy) don't have the right unit ID or are only available with their japan ID, sorry for the inconvenience
 - his rarity and where you can find him
+- his Pirate Rumble Style (if he has one)
 - his classes
   - dual units show their classes as :
 
@@ -51,16 +52,16 @@ This section is composed of collapsible panels, one for every statistic availabl
   - when you key unlocked the unit, the color of the limit break is updated to red like in the game
 - Potentials Abilities level
 - Support level
-- Pirate Festival
+- Pirate Rumble
   - Special Level
   - Ability Level
 - Evolution (see below for more details)
 
-> Concerning the tracking of Pirate Fest Ability level and Special an issue is open and should be completed when we will understand how they worked! So probably when they will be available on global. You can subscribe to [this issue](https://github.com/Nagarian/optc-box-manager/issues/49) to be warned when they will be released.
-
 As you can notice, `Unit Level` and `Sockets` are not present into this list. The main reason behind this decision is driven by the unecessity for the authors of the application to track them. Indeed, nowadays it's pretty easy to maxed out the level as needed or filled up/replaced sockets as required. In addition, there resources (books, turtle, ) are all stackable compared to cotton candy.
 
 However, if you feel we are wrong and we should change our mind please get in touch, we are open to suggestions/ideas!😉
+
+> Concerning the tracking of `Sockets`,we have change our mind since PR statistics depend on the socket the unit possess. So we will add its tracking. You can subscribe to [this issue](https://github.com/Nagarian/optc-box-manager/issues/102) to be warned when it will be released.
 
 ![Edit unit detail demo](images/details/edit-details.gif "Edit unit detail demo")
 
