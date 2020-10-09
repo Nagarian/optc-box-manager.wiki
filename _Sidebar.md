@@ -4,8 +4,8 @@
 
 1. [Getting Started](Getting-Started)
 2. [Adding units to your box](Add-Units)
-3. [Edit Unit Detail](Detail)
-4. [Bulk Edit](Bulk-Edit)
+3. [Bulk Edit](Bulk-Edit)
+4. [Edit Unit Detail](Detail)
 
 <!-- 5. [Box Search](Search)
    1. [Filters](Filters)
@@ -19,7 +19,6 @@
 <!-- 8. [Settings](Settings)
    1. [Export/Import/Reset](Export-Import-Reset)
    2. [Update and changelog](Update-and-changelog)
-   3. [Beta Feature](Beta-Feature)
 9. [FAQ](FAQ) -->
 
 ## Featured video

@@ -1,26 +1,36 @@
 # Sugo Cleaner
 
-With this tool, you can more easily clean your box after a pull on a Sugo Fest. In addition, you will be prepared for the next Skill-up event incoming.
+After going into the tavern and make some Sugo-Fest pull you will have a dirty box. Between duplicates, new units and trash units, you generally ended-up with a lot of units to check one by one. In fact, OPTC have based one of its gameplay mechanics above this duplicate management. With them you can:
+
+- have a chance to level-up his special
+- unlock/level-up his support ability
+- level-up randomly one Potential Ability
+- unlock/level-up randomly one power socket
+
+That's a lot of condition and variables to remember and each of them has some particularity skill-up events, LB materials, ... So, to simplify and optimize this cleaning process, we have developed one tool: **Sugo Cleaner**
+
+With it, we have reverted the process by starting from the unit pulled and suggest how to deal with it while the game force you to find the receiving unit to use on it. Cleaning is thus more efficient, and to go beyond you will be able to classify these units into diverse listing.
+
+Videos are more telling than a long speech, so we invite you to watch this one which demonstrates how it works:
 
 [![OPTC Box Manager - How To use Sugo Cleaner ?](https://img.youtube.com/vi/qvkJ-F54Re4/maxresdefault.jpg)](https://youtu.be/qvkJ-F54Re4)
 
 ## How it works
 
-This tool will help you sort your box by creating temporary list. Indeed, on this screen you will not add units on your box directly, instead you will be suggested on how to spend it efficiently.
-
-1. Open it by clicking on this button
-![Access to Sugo Cleaner](images/sugocleaner/step-1.png)
-2. Click on the + icon to add all the units you've got from the pull
+1. On the game, go on the tavern and pull at Sugo-Fest
+2. On OPTC-BM, open **Sugo-Cleaner** by clicking on ![Sugo-cleaner button](images/icons/sugo-cleaner.png "Sugo-cleaner button")
+3. Click on the ![add button](images/icons/add.png "add button") and on the opened popup, search and list all the units you pulled
+4. Once done, all the units are added to the `To clean` list, waiting you and your decisions
 ![Add you pulled units](images/sugocleaner/step-2.png)
-3. Once done, click on the unit to see what to do with it
+5. Click on a unit to see what to do with it
 ![what to do with the new unit](images/sugocleaner/step-3.png)
-4. Choose one option from :
-   - **Keep it** : the unit will be added to your box and remove from Sugo Cleaner
-   - **To Sell** or **Waiting for skill up**: with those options, the unit will be moved to the corresponding list. As their names implied, those lists exist to help you sort units with what you want to do with them.
-   - **Dismiss**: in case you have already treated an unit, use this option to remove it from Sugo Cleaner
-   - If you already own this unit or one of his evolution, you can choose on which to spend your current copy, click on his icon to open the next screen
+6. On this screen, you can choose one avalaible option from those :
+   - `[an unit box]`: If you already own this unit or one of his evolution, you can choose between one of them to spend your current copy, click on his icon to open the next screen
     ![what to do with the new unit](images/sugocleaner/step-4.png)
+   - `Keep it` : the unit will be added to your box and remove from Sugo Cleaner
+   - `To Sell` or `Waiting for XXX` with those options, the unit will be moved to the corresponding list. As their names implied, those lists exist to help you sort units with what you want to do with them.
+   - `Dismiss` in case you have already treated an unit, use this option to remove it from Sugo Cleaner
 
-5. If you've chosen to spend your copy on a unit you have (see the previous point), the detail screen open and you can make the corresponding modifications that's occurred when you spend it on the game. (IE: you gain a support, a potential and a level up). When you click on the confirm button, the copy will automatically be removed from the Sugo Cleaner screen.
+7. If you have chosen to spend your copy on a unit you have (see the previous point), the detail screen open and you can make the corresponding modifications that's occurred when you spend it on the game. (IE: you gain a support, a potential and a level up). When you click on the confirm button, the copy will automatically be removed from the Sugo Cleaner screen.
 
 Happy Cleaning and good luck with your pull !
