@@ -51,7 +51,7 @@ Like any other website theses days, We have implemented Dark/Light theme in orde
 
 ### Cache
 
-With update 2.0, we have introduced a major bug with the caching of character images. This bug lead OPTC-BM to use much more disk than required, and blocked us to push the fix automatically. If you are affected, please follow [the procedure described here](bugfix-cache-issue.md)
+With update 2.0, we have introduced a major bug with the caching of character images. This bug lead OPTC-BM to use much more disk than required, and blocked us to push the fix automatically. If you are affected, please follow [the procedure described here](bugfix-cache-issue)
 
 In case we screwed up again, we have added this specific button to perform this task more easily and directly from the application.
 
