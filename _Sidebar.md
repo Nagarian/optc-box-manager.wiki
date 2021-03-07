@@ -16,10 +16,8 @@
 6. [Sugo Cleaner](SugoCleaner)
 7. [Gather Island](GatherIsland)
 
-<!-- 8. [Settings](Settings)
-   1. [Export/Import/Reset](Export-Import-Reset)
-   2. [Update and changelog](Update-and-changelog)
-9. [FAQ](FAQ) -->
+8. [Extras & Settings](Extras)
+<!-- 9. [FAQ](FAQ) -->
 
 ## Featured video
 
