@@ -57,12 +57,6 @@ This section is composed of collapsible panels, one for every statistic availabl
   - Ability Level
 - Evolution (see below for more details)
 
-As you can notice, `Unit Level` and `Sockets` are not present into this list. The main reason behind this decision is driven by the unecessity for the authors of the application to track them. Indeed, nowadays it's pretty easy to maxed out the level as needed or filled up/replaced sockets as required. In addition, there resources (books, turtle, ) are all stackable compared to cotton candy.
-
-However, if you feel we are wrong and we should change our mind please get in touch, we are open to suggestions/ideas!😉
-
-> Concerning the tracking of `Sockets`,we have change our mind since PR statistics depend on the socket the unit possess. So we will add its tracking. You can subscribe to [this issue](https://github.com/Nagarian/optc-box-manager/issues/102) to be warned when it will be released.
-
 ![Edit unit detail demo](images/details/edit-details.gif "Edit unit detail demo")
 
 ### Evolution
