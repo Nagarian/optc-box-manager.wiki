@@ -9,7 +9,6 @@ On it, you will some extras tools from:
 - [Extras](#extras)
   - [Credits Page](#credits-page)
   - [Changelog Page](#changelog-page)
-  - [Discord](#discord)
   - [Wiki](#wiki)
   - [Export For Page](#export-for-page)
   - [Settings](#settings)
@@ -24,10 +23,6 @@ Check it out yourself :wink:
 ## Changelog Page
 
 You can find the list of all the feature/bugs we implement/fixed on it. We retrieve it directly from <https://github.com/Nagarian/optc-box-manager/releases>
-
-## Discord
-
-In order to simplify communication between users and developers we have opened a Discord Server, you can join us on it to discuss about OPTC-BM. Here you can ask for help if you don't understand how to use the application or if you have some suggestions or even if you find a bug!
 
 ## Wiki
 

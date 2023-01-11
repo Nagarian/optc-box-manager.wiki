@@ -40,22 +40,26 @@ Located at the top of the page, you can find basic information about your unit l
 
 This section is composed of collapsible panels, one for every statistic available for tracking from this list:
 
+- Level and Level Limit Break
 - Special Level
 - Cotton Candies
   - ATK
   - HP
   - RCV
-- Limit Break level
+- Limit Break
   - when the unit has **Captain Ability** amelioration, you are also informed about its current and max state
   - when the unit has locked **Sailor Ability**, they will appear as greyed until you gain them following the LB level
   - you can click on the little icons (socket/special/sailor...) to update the level at the corresponding level
   - when you key unlocked the unit, the color of the limit break is updated to red like in the game
-- Potentials Abilities level
-- Support level
+- Potentials Abilities
+- Support
 - Pirate Rumble
-  - Special Level
-  - Ability Level
+  - Special
+  - Ability
+  - GP
+- Power sockets
 - Evolution (see below for more details)
+- Ink effects
 
 ![Edit unit detail demo](images/details/edit-details.gif "Edit unit detail demo")
 

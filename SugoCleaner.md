@@ -2,9 +2,10 @@
 
 After going into the tavern and make some Sugo-Fest pull you will have a dirty box. Between duplicates, new units and trash units, you generally ended-up with a lot of units to check one by one. In fact, OPTC have based one of its gameplay mechanics above this duplicate management. With them you can:
 
-- have a chance to level-up his special
+- level-up his special
+- level-up his Level Limit Break
 - unlock/level-up his support ability
-- level-up randomly one Potential Ability
+- level-up one Potential Ability
 - unlock/level-up randomly one power socket
 
 That's a lot of condition and variables to remember and each of them has some particularity skill-up events, LB materials, ... So, to simplify and optimize this cleaning process, we have developed one tool: **Sugo Cleaner**
@@ -31,6 +32,7 @@ Videos are more telling than a long speech, so we invite you to watch this one w
    - `To Sell` or `Waiting for XXX` with those options, the unit will be moved to the corresponding list. As their names implied, those lists exist to help you sort units with what you want to do with them.
    - `Dismiss` in case you have already treated an unit, use this option to remove it from Sugo Cleaner
 
-7. If you have chosen to spend your copy on a unit you have (see the previous point), the detail screen open and you can make the corresponding modifications that's occurred when you spend it on the game. (IE: you gain a support, a potential and a level up). When you click on the confirm button, the copy will automatically be removed from the Sugo Cleaner screen.
+7. If you have chosen to spend your copy on a unit you have (see the previous point), the detail screen open and you can make the corresponding modifications that's occurred when you spend it on the game. NB: Level LB, Special Level and support Level are automatically increased like in the game, so you should only have Potential and Power socket to handle yourself.
+8. When you click on the confirm button, the copy will automatically be removed from the Sugo Cleaner screen.
 
 Happy Cleaning and good luck with your pull !
