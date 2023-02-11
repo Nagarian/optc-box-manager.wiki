@@ -20,7 +20,7 @@ Videos are more telling than a long speech, so we invite you to watch this one w
 
 1. On the game, go on the tavern and pull at Sugo-Fest
 2. On OPTC-BM, open **Sugo-Cleaner** by clicking on ![Sugo-cleaner button](images/icons/sugo-cleaner.png "Sugo-cleaner button")
-3. Click on the ![add button](images/icons/add.png "add button") and on the opened popup, search and list all the units you pulled
+3. Click on the ![add button](images/icons/add.png "add button") and on the opened popup, search and list all the units you pulled or use the Image Analyzer component which will handle it automatically for you! Select ![Import Tavern Screenshot button](images/icons/screenshot-tavern.png "Import Tavern Screenshot button") to import them
 4. Once done, all the units are added to the `To clean` list, waiting you and your decisions
 ![Add you pulled units](images/sugocleaner/step-2.png)
 5. Click on a unit to see what to do with it

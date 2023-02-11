@@ -13,6 +13,7 @@ On it, you will some extras tools from:
   - [Export For Page](#export-for-page)
   - [Settings](#settings)
     - [Theme](#theme)
+    - [Game version](#game-version)
     - [Cache](#cache)
     - [Backup](#backup)
 
@@ -43,6 +44,10 @@ On this screen, you will find very specific options related to OPTC-BM. Here you
 ### Theme
 
 Like any other website theses days, We have implemented Dark/Light theme in order to protect your eyes from blue light. So feel free to choose which one you prefer.
+
+### Game version
+
+This setting will help the image analyzer component to be more efficient in finding the right id of the characters.
 
 ### Cache
 
