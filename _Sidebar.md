@@ -15,7 +15,6 @@
 
 6. [Sugo Cleaner](SugoCleaner)
 7. [Gather Island](GatherIsland)
-
 8. [Extras & Settings](Extras)
 <!-- 9. [FAQ](FAQ) -->
 10. [Image Analyzer (Advanced users)](Image-Analyzer)
